@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enchiladas Michoacanas La Ruana | Auténtico Sabor Mexicano | Bellflower, CA</title>
+<meta name="description" content="Auténtico sabor mexicano en Bellflower. Traditional Michoacán-style enchiladas, quesadillas, chilaquiles & more. Dine in, takeout & delivery.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --orange: #f26a1f;
+  --orange-deep: #d9551a;
+  --orange-light: #ff8845;
+  --black: #0e0e0e;
+  --black-soft: #1a1a1a;
+  --black-card: #232323;
+  --cream: #faf6ee;
+  --cream-soft: #f0e9d9;
+  --logo-teal: #2db5b8;
+  --logo-yellow: #f5c518;
+  --logo-red: #e63946;
+  --logo-green: #4caf50;
+  --logo-blue: #1976d2;
+  --shadow: rgba(0, 0, 0, 0.3);
+  --shadow-deep: rgba(0, 0, 0, 0.5);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  background: var(--black);
+  color: var(--cream);
+  line-height: 1.6;
+  overflow-x: hidden;
+  padding-bottom: 80px;
+}
+
+.top-bar {
+  background: var(--orange);
+  color: var(--black);
+  padding: 8px 20px;
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.top-bar .pulse {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--black);
+  border-radius: 50%;
+  margin-right: 8px;
+  animation: pulse 2s infinite;
+  vertical-align: middle;
+}
+
+.top-bar.closed { background: var(--logo-red); color: var(--cream); }
+.top-bar.closed .pulse { background: var(--cream); }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background: rgba(14, 14, 14, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(242, 106, 31, 0.2);
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 100;
+}
+
+.nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--cream); }
+.nav-logo img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--orange); }
+.nav-logo .name { font-family: 'Fraunces', serif; font-weight: 800; font-size: 17px; line-height: 1.1; letter-spacing: -0.02em; }
+.nav-logo .name span { display: block; font-size: 10px; font-weight: 600; color: var(--orange); letter-spacing: 0.15em; text-transform: uppercase; margin-top: 3px; }
+.nav-links { display: none; gap: 32px; list-style: none; }
+.nav-links a { text-decoration: none; color: var(--cream); font-weight: 500; font-size: 14px; letter-spacing: 0.02em; transition: color 0.2s; }
+.nav-links a:hover { color: var(--orange); }
+.nav-cta { background: var(--orange); color: var(--black); padding: 10px 18px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase; transition: all 0.2s; }
+.nav-cta:hover { background: var(--orange-light); transform: translateY(-1px); }
+
+@media (min-width: 900px) { .nav-links { display: flex; } }
+
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 24px;
+  overflow: hidden;
+  background: var(--black);
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 6px;
+  background: linear-gradient(90deg,
+    var(--logo-teal) 0%, var(--logo-teal) 20%,
+    var(--logo-yellow) 20%, var(--logo-yellow) 40%,
+    var(--logo-red) 40%, var(--logo-red) 60%,
+    var(--logo-green) 60%, var(--logo-green) 80%,
+    var(--logo-blue) 80%, var(--logo-blue) 100%);
+  z-index: 3;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(14,14,14,0.85) 0%, rgba(14,14,14,0.65) 50%, rgba(242,106,31,0.45) 100%),
+    url('images/food2.jpg') center/cover no-repeat;
+  z-index: 1;
+}
+
+.hero-content { max-width: 1200px; margin: 0 auto; width: 100%; position: relative; z-index: 2; }
+
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 8px 18px;
+  background: rgba(242, 106, 31, 0.15);
+  border: 1.5px solid var(--orange);
+  border-radius: 999px;
+  color: var(--orange);
+  font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700;
+  margin-bottom: 28px;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.hero h1 {
+  font-family: 'Fraunces', serif;
+  font-weight: 900;
+  font-size: clamp(54px, 11vw, 140px);
+  line-height: 0.88;
+  letter-spacing: -0.045em;
+  margin-bottom: 16px;
+  animation: fadeInUp 0.9s ease-out 0.1s both;
+}
+
+.hero h1 .l-1 { color: var(--logo-teal); }
+.hero h1 .l-2 { color: var(--logo-red); }
+.hero h1 .l-3 { color: var(--logo-yellow); }
+.hero h1 .l-4 { color: var(--logo-green); }
+.hero h1 .l-5 { color: var(--logo-blue); }
+.hero h1 .l-rest { color: var(--cream); }
+
+.hero h1 em {
+  display: block;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--orange);
+  font-size: 0.55em;
+  margin-top: 8px;
+  font-variation-settings: "opsz" 144;
+}
+
+.hero p.tagline {
+  font-size: clamp(17px, 2vw, 21px);
+  color: var(--cream);
+  max-width: 580px;
+  margin: 32px 0 40px;
+  opacity: 0.88;
+  font-weight: 400;
+  animation: fadeInUp 0.9s ease-out 0.3s both;
+}
+
+.hero-cta-row { display: flex; flex-wrap: wrap; gap: 14px; animation: fadeInUp 0.9s ease-out 0.4s both; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 16px 28px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700; font-size: 15px; letter-spacing: 0.03em;
+  transition: all 0.25s;
+  border: none; cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-primary { background: var(--orange); color: var(--black); box-shadow: 0 4px 24px rgba(242, 106, 31, 0.5); }
+.btn-primary:hover { background: var(--orange-light); transform: translateY(-2px); box-shadow: 0 6px 28px rgba(242, 106, 31, 0.6); }
+.btn-secondary { background: transparent; color: var(--cream); border: 2px solid var(--cream); }
+.btn-secondary:hover { background: var(--cream); color: var(--black); transform: translateY(-2px); }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  color: var(--orange);
+  font-weight: 600;
+  text-transform: uppercase;
+  z-index: 2;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(-6px); }
+}
+
+.section { padding: 96px 24px; max-width: 1200px; margin: 0 auto; }
+
+.section-header { text-align: center; margin-bottom: 56px; }
+
+.section-eyebrow {
+  display: inline-block;
+  color: var(--orange);
+  font-size: 12px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 16px;
+  position: relative;
+  padding: 0 32px;
+}
+
+.section-eyebrow::before, .section-eyebrow::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 1.5px;
+  background: var(--orange);
+}
+.section-eyebrow::before { left: 0; }
+.section-eyebrow::after { right: 0; }
+
+.section h2 {
+  font-family: 'Fraunces', serif;
+  font-weight: 800;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  margin-bottom: 20px;
+}
+
+.section h2 em { font-style: italic; font-weight: 400; color: var(--orange); }
+
+.section-header p { max-width: 580px; margin: 0 auto; font-size: 17px; color: rgba(250, 246, 238, 0.7); }
+
+.about { background: var(--black-soft); position: relative; overflow: hidden; }
+
+.about-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .about-grid { grid-template-columns: 1fr 1fr; gap: 72px; }
+}
+
+.about-image {
+  position: relative;
+  aspect-ratio: 4/5;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px var(--shadow-deep);
+}
+
+.about-image img { width: 100%; height: 100%; object-fit: cover; }
+
+.about-image .badge {
+  position: absolute;
+  bottom: -24px;
+  right: -24px;
+  background: var(--orange);
+  color: var(--black);
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-weight: 700;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.2;
+  transform: rotate(-8deg);
+  box-shadow: 0 12px 32px rgba(242, 106, 31, 0.5);
+  border: 4px solid var(--black-soft);
+}
+
+.about-image .badge strong {
+  display: block;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 1;
+  margin: 4px 0;
+  letter-spacing: -0.02em;
+}
+
+.about-text h2 { margin-bottom: 24px; }
+.about-text p { font-size: 17px; color: rgba(250, 246, 238, 0.8); margin-bottom: 18px; line-height: 1.75; }
+
+.about-text .signature {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 22px;
+  color: var(--orange);
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(242, 106, 31, 0.3);
+}
+
+.color-bar {
+  display: flex;
+  height: 4px;
+  width: 80px;
+  margin-bottom: 20px;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.color-bar span { flex: 1; }
+.color-bar span:nth-child(1) { background: var(--logo-teal); }
+.color-bar span:nth-child(2) { background: var(--logo-yellow); }
+.color-bar span:nth-child(3) { background: var(--logo-red); }
+.color-bar span:nth-child(4) { background: var(--logo-green); }
+.color-bar span:nth-child(5) { background: var(--logo-blue); }
+
+.menu { background: var(--black); }
+
+.menu-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 56px;
+}
+
+.menu-tab {
+  padding: 10px 22px;
+  background: transparent;
+  border: 1.5px solid rgba(250, 246, 238, 0.2);
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(250, 246, 238, 0.7);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+
+.menu-tab.active, .menu-tab:hover {
+  background: var(--orange);
+  color: var(--black);
+  border-color: var(--orange);
+}
+
+.menu-grid { display: grid; grid-template-columns: 1fr; gap: 28px; }
+
+@media (min-width: 600px) { .menu-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1000px) { .menu-grid { grid-template-columns: repeat(3, 1fr); } }
+
+.menu-item {
+  background: var(--black-card);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s;
+  cursor: pointer;
+  position: relative;
+  border: 1px solid rgba(250, 246, 238, 0.05);
+}
+
+.menu-item:hover {
+  transform: translateY(-6px);
+  border-color: var(--orange);
+  box-shadow: 0 20px 50px var(--shadow-deep);
+}
+
+.menu-item-image { aspect-ratio: 4/3; overflow: hidden; position: relative; }
+.menu-item-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+.menu-item:hover .menu-item-image img { transform: scale(1.06); }
+
+.menu-item-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--orange);
+  color: var(--black);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.menu-item-content { padding: 24px; }
+.menu-item-header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 8px; }
+.menu-item h3 { font-family: 'Fraunces', serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em; color: var(--cream); }
+.menu-item .price { font-family: 'Fraunces', serif; font-weight: 700; font-size: 20px; color: var(--orange); white-space: nowrap; }
+.menu-item p { font-size: 14px; color: rgba(250, 246, 238, 0.65); line-height: 1.55; }
+
+.menu-footnote { text-align: center; margin-top: 56px; font-size: 13px; color: rgba(250, 246, 238, 0.5); font-style: italic; }
+
+.order { background: var(--orange); color: var(--black); padding: 96px 24px; position: relative; overflow: hidden; }
+
+.order::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--logo-teal), var(--logo-yellow), var(--logo-red), var(--logo-green), var(--logo-blue));
+}
+
+.order-inner { max-width: 1200px; margin: 0 auto; }
+
+.order .section-eyebrow { color: var(--black); }
+.order .section-eyebrow::before, .order .section-eyebrow::after { background: var(--black); }
+.order .section-header h2 { color: var(--black); }
+.order .section-header h2 em { color: var(--cream); }
+.order .section-header p { color: rgba(14, 14, 14, 0.75); }
+
+.order-apps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 56px;
+}
+
+.order-app {
+  background: var(--black);
+  color: var(--cream);
+  border-radius: 12px;
+  padding: 28px;
+  text-decoration: none;
+  transition: all 0.25s;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.order-app::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--orange);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+
+.order-app:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.4); }
+.order-app:hover::before { transform: scaleX(1); }
+
+.order-app .app-time { font-size: 11px; color: var(--orange); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.order-app .app-name { font-family: 'Fraunces', serif; font-size: 24px; font-weight: 700; letter-spacing: -0.01em; }
+.order-app .app-fee { font-size: 13px; color: rgba(250, 246, 238, 0.6); }
+
+.order-direct {
+  margin-top: 48px;
+  padding: 36px;
+  background: var(--black);
+  border-radius: 12px;
+  text-align: center;
+  color: var(--cream);
+}
+
+.order-direct h3 { font-family: 'Fraunces', serif; font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+.order-direct p { margin-bottom: 20px; opacity: 0.7; }
+.order-direct .phone { font-family: 'Fraunces', serif; font-size: 36px; font-weight: 800; color: var(--orange); text-decoration: none; letter-spacing: -0.02em; }
+
+.gallery { background: var(--black-soft); }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 220px);
+    gap: 16px;
+  }
+  .gallery-grid > :nth-child(1) { grid-column: span 2; grid-row: span 2; }
+  .gallery-grid > :nth-child(4) { grid-row: span 2; }
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 6px;
+  position: relative;
+  cursor: pointer;
+  background: var(--black);
+  aspect-ratio: 1;
+}
+
+@media (min-width: 768px) { .gallery-item { aspect-ratio: auto; height: 100%; } }
+
+.gallery-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.6s, filter 0.4s;
+  filter: saturate(1.1);
+}
+
+.gallery-item:hover img { transform: scale(1.08); filter: saturate(1.3); }
+
+.reviews { background: var(--black); }
+
+.reviews-rating {
+  text-align: center;
+  margin-bottom: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.stars { display: flex; gap: 4px; font-size: 32px; color: var(--logo-yellow); }
+.rating-text { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 600; color: var(--cream); }
+.rating-text strong { font-size: 36px; color: var(--orange); }
+
+.reviews-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+@media (min-width: 768px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+
+.review-card {
+  background: var(--black-card);
+  padding: 32px;
+  border-radius: 8px;
+  position: relative;
+  border: 1px solid rgba(250, 246, 238, 0.05);
+  transition: all 0.3s;
+}
+
+.review-card:hover { border-color: var(--orange); }
+.review-card:nth-child(1) { border-top: 3px solid var(--logo-teal); }
+.review-card:nth-child(2) { border-top: 3px solid var(--logo-red); }
+.review-card:nth-child(3) { border-top: 3px solid var(--logo-green); }
+
+.review-card::before {
+  content: '"';
+  position: absolute;
+  top: 8px;
+  right: 24px;
+  font-family: 'Fraunces', serif;
+  font-size: 90px;
+  color: var(--orange);
+  opacity: 0.2;
+  line-height: 1;
+}
+
+.review-card .review-stars { display: flex; gap: 2px; color: var(--logo-yellow); margin-bottom: 16px; position: relative; font-size: 16px; }
+
+.review-card p {
+  font-family: 'Fraunces', serif;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.65;
+  color: var(--cream);
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.review-card .reviewer { display: flex; align-items: center; gap: 12px; }
+
+.review-card .reviewer-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 17px;
+  font-family: 'Fraunces', serif;
+}
+
+.review-card:nth-child(1) .reviewer-avatar { background: var(--logo-teal); }
+.review-card:nth-child(2) .reviewer-avatar { background: var(--logo-red); }
+.review-card:nth-child(3) .reviewer-avatar { background: var(--logo-green); }
+
+.reviewer-info .name { font-weight: 600; font-size: 15px; color: var(--cream); }
+.reviewer-info .meta { font-size: 12px; color: rgba(250, 246, 238, 0.5); }
+
+.location { background: var(--black-soft); }
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (min-width: 900px) { .location-grid { grid-template-columns: 1fr 1fr; gap: 56px; } }
+
+.location-info h2 { margin-bottom: 24px; }
+
+.location-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px 0;
+  border-bottom: 1px solid rgba(250, 246, 238, 0.08);
+}
+
+.location-detail:last-child { border-bottom: none; }
+
+.location-detail .icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+  font-weight: 700;
+}
+
+.location-detail .label { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--orange); font-weight: 700; margin-bottom: 6px; }
+.location-detail .value { font-family: 'Fraunces', serif; font-size: 19px; font-weight: 600; color: var(--cream); }
+.location-detail a { color: var(--cream); text-decoration: none; }
+.location-detail a:hover { color: var(--orange); }
+
+.hours-table {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px 24px;
+  margin-top: 8px;
+}
+
+.hours-table .day { font-weight: 600; font-size: 15px; color: var(--cream); }
+.hours-table .time { font-family: 'Fraunces', serif; font-size: 15px; color: rgba(250, 246, 238, 0.7); }
+.hours-table .closed { color: var(--logo-red); font-weight: 600; }
+
+.hours-table .day.today, .hours-table .time.today { color: var(--orange); font-weight: 700; }
+.hours-table .day.today::after {
+  content: ' • TODAY';
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  margin-left: 6px;
+  background: var(--orange);
+  color: var(--black);
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.location-map {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 16px 48px var(--shadow-deep);
+  min-height: 420px;
+  position: relative;
+  border: 2px solid var(--orange);
+}
+
+.location-map iframe { width: 100%; height: 100%; border: 0; filter: invert(0.92) hue-rotate(180deg) saturate(0.7); }
+
+footer {
+  background: var(--black);
+  color: var(--cream);
+  padding: 72px 24px 40px;
+  text-align: center;
+  position: relative;
+}
+
+footer::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--logo-teal), var(--logo-yellow), var(--logo-red), var(--logo-green), var(--logo-blue));
+}
+
+.footer-logo {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  margin: 0 auto 24px;
+  display: block;
+  box-shadow: 0 0 0 4px var(--orange), 0 8px 28px rgba(242, 106, 31, 0.3);
+}
+
+footer h3 { font-family: 'Fraunces', serif; font-size: 32px; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.025em; }
+footer .tagline { font-family: 'Fraunces', serif; font-style: italic; color: var(--orange); font-size: 18px; margin-bottom: 36px; }
+
+.social-links { display: flex; justify-content: center; gap: 14px; margin-bottom: 40px; }
+
+.social-links a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--black-card);
+  border: 1.5px solid rgba(250, 246, 238, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cream);
+  text-decoration: none;
+  transition: all 0.25s;
+}
+
+.social-links a:hover { background: var(--orange); border-color: var(--orange); color: var(--black); transform: translateY(-3px); }
+.social-links svg { width: 20px; height: 20px; }
+
+.footer-divider { width: 60px; height: 1px; background: rgba(250, 246, 238, 0.2); margin: 0 auto 24px; }
+
+footer .copyright { font-size: 13px; color: rgba(250, 246, 238, 0.4); }
+
+.mobile-bar {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  background: var(--black);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  z-index: 100;
+  box-shadow: 0 -4px 24px rgba(0,0,0,0.5);
+}
+
+.mobile-bar::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--logo-teal), var(--logo-yellow), var(--logo-red), var(--logo-green), var(--logo-blue));
+}
+
+.mobile-bar a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 12px 4px;
+  text-decoration: none;
+  color: var(--cream);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+
+.mobile-bar a:hover, .mobile-bar a:active { background: rgba(242, 106, 31, 0.15); }
+.mobile-bar a svg { width: 22px; height: 22px; }
+.mobile-bar a.primary { background: var(--orange); color: var(--black); }
+
+@media (min-width: 900px) {
+  .mobile-bar { display: none; }
+  body { padding-bottom: 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="top-bar" id="topBar">
+  <span class="pulse"></span>
+  <span id="openStatus">Open Now • Closes 6:30 PM</span>
+</div>
+
+<nav>
+  <a href="#" class="nav-logo">
+    <img src="images/logo.jpeg" alt="La Ruana logo">
+    <div class="name">La Ruana<span>Auténtico Sabor</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#order">Order</a></li>
+    <li><a href="#location">Visit</a></li>
+  </ul>
+  <a href="#order" class="nav-cta">Order Now</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">★ Bellflower's Favorite Mexican ★</div>
+    <h1>
+      <span class="l-1">L</span><span class="l-2">A</span>
+      <span class="l-3">R</span><span class="l-rest">U</span><span class="l-4">A</span><span class="l-5">N</span><span class="l-rest">A</span>
+      <em>Auténtico sabor mexicano.</em>
+    </h1>
+    <p class="tagline">Traditional Michoacán-style enchiladas, chilaquiles, quesadillas, and more. Straight from our kitchen to your table since day one.</p>
+    <div class="hero-cta-row">
+      <a href="#order" class="btn btn-primary">
+        Order Online
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#menu" class="btn btn-secondary">View Menu</a>
+    </div>
+  </div>
+  <div class="scroll-cue">Scroll ↓</div>
+</section>
+
+<section class="section about" id="about">
+  <div class="about-grid">
+    <div class="about-image">
+      <img src="images/interior2.jpg" alt="Inside La Ruana restaurant">
+      <div class="badge">
+        <span>Auténtico</span>
+        <strong>Sabor</strong>
+        <span>Mexicano</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="color-bar">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <span class="section-eyebrow" style="padding: 0;">Nuestra historia</span>
+      <h2 style="margin-top: 14px;">From <em>Michoacán</em> to your table.</h2>
+      <p>La Ruana brings the rich, soulful flavors of Michoacán, the land of carnitas, corundas, and our beloved enchiladas, to the heart of Bellflower. Every plate is made with the same care our families have passed down for generations.</p>
+      <p>Walk in for a hot meal, call in for pickup, or order delivery. Whatever you choose, you'll taste the difference real Mexican cooking makes.</p>
+      <div class="signature">Bienvenidos a casa</div>
+    </div>
+  </div>
+</section>
+
+<section class="section menu" id="menu">
+  <div class="section-header">
+    <span class="section-eyebrow">Nuestro menú</span>
+    <h2>Made fresh, <em>served warm.</em></h2>
+    <p>A taste of our most-loved dishes. The full menu is available in-store and online.</p>
+  </div>
+
+  <div class="menu-tabs">
+    <button class="menu-tab active">Bestsellers</button>
+    <button class="menu-tab">Breakfast</button>
+    <button class="menu-tab">Enchiladas</button>
+    <button class="menu-tab">Quesadillas</button>
+    <button class="menu-tab">Drinks</button>
+  </div>
+
+  <div class="menu-grid">
+    <div class="menu-item">
+      <div class="menu-item-image">
+        <span class="menu-item-badge">Bestseller</span>
+        <img src="images/food1.jpg" alt="Chilaquiles with avocado and eggs">
+      </div>
+      <div class="menu-item-content">
+        <div class="menu-item-header">
+          <h3>Chilaquiles con Huevo</h3>
+          <span class="price">$14</span>
+        </div>
+        <p>Crispy tortilla chips simmered in salsa, topped with avocado, crema, queso fresco, and scrambled eggs. Served with refried beans.</p>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <div class="menu-item-image">
+        <span class="menu-item-badge">Signature</span>
+        <img src="images/food2.jpg" alt="Enchiladas Michoacanas with carne asada">
+      </div>
+      <div class="menu-item-content">
+        <div class="menu-item-header">
+          <h3>Enchiladas Michoacanas</h3>
+          <span class="price">$16</span>
+        </div>
+        <p>Our pride. Hand-dipped tortillas in red chile sauce, topped with lettuce, tomato, queso, and your choice of carne asada or chicken.</p>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <div class="menu-item-image">
+        <img src="images/food3.jpg" alt="Quesadilla with pico de gallo and avocado salsa">
+      </div>
+      <div class="menu-item-content">
+        <div class="menu-item-header">
+          <h3>Quesadilla La Ruana</h3>
+          <span class="price">$13</span>
+        </div>
+        <p>Hand-pressed corn tortilla loaded with melted cheese, served with pico de gallo, roasted onion, and creamy avocado salsa.</p>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <div class="menu-item-image">
+        <img src="images/food4.jpg" alt="Chicken in red chile sauce over rice">
+      </div>
+      <div class="menu-item-content">
+        <div class="menu-item-header">
+          <h3>Pollo en Chile Rojo</h3>
+          <span class="price">$15</span>
+        </div>
+        <p>Tender chicken simmered in our house red chile sauce, served over a bed of Mexican rice. A comforting Michoacán classic.</p>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <div class="menu-item-image">
+        <img src="images/food2.jpg" alt="Carne asada plate">
+      </div>
+      <div class="menu-item-content">
+        <div class="menu-item-header">
+          <h3>Plato Carne Asada</h3>
+          <span class="price">$18</span>
+        </div>
+        <p>Grilled steak served with rice, beans, fresh tortillas, and roasted vegetables. A hearty plate that always satisfies.</p>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <div class="menu-item-image">
+        <img src="images/food1.jpg" alt="Breakfast plate with chilaquiles">
+      </div>
+      <div class="menu-item-content">
+        <div class="menu-item-header">
+          <h3>Desayuno Mexicano</h3>
+          <span class="price">$13</span>
+        </div>
+        <p>Two eggs any style with refried beans, avocado, and a side of chilaquiles or chorizo. Comes with fresh tortillas.</p>
+      </div>
+    </div>
+  </div>
+
+  <p class="menu-footnote">* Prices and availability may vary. See full menu when you order.</p>
+</section>
+
+<section class="order" id="order">
+  <div class="order-inner">
+    <div class="section-header">
+      <span class="section-eyebrow">Pide en línea</span>
+      <h2>Order in. <em>We deliver.</em></h2>
+      <p>Pick up in 15–25 minutes, or get it brought to your door through your favorite delivery app.</p>
+    </div>
+
+    <div class="order-apps">
+      <a href="#" class="order-app">
+        <span class="app-time">Ready in 15 min</span>
+        <span class="app-name">Seamless</span>
+        <span class="app-fee">No fees</span>
+      </a>
+      <a href="#" class="order-app">
+        <span class="app-time">Ready in 15 min</span>
+        <span class="app-name">Grubhub</span>
+        <span class="app-fee">No fees</span>
+      </a>
+      <a href="#" class="order-app">
+        <span class="app-time">Ready in 8–23 min</span>
+        <span class="app-name">Uber Eats</span>
+        <span class="app-fee">No fees</span>
+      </a>
+      <a href="#" class="order-app">
+        <span class="app-time">Ready in 8–23 min</span>
+        <span class="app-name">Postmates</span>
+        <span class="app-fee">No fees</span>
+      </a>
+    </div>
+
+    <div class="order-direct">
+      <h3>Or call us directly</h3>
+      <p>Talk to us. We'll have it ready when you arrive.</p>
+      <a href="tel:5627359542" class="phone">(562) 735-9542</a>
+    </div>
+  </div>
+</section>
+
+<section class="section gallery">
+  <div class="section-header">
+    <span class="section-eyebrow">Galería</span>
+    <h2>A little taste, <em>visually.</em></h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="images/food2.jpg" alt="Carne asada plate"></div>
+    <div class="gallery-item"><img src="images/food1.jpg" alt="Chilaquiles"></div>
+    <div class="gallery-item"><img src="images/interior1.jpg" alt="Restaurant interior with mural"></div>
+    <div class="gallery-item"><img src="images/food3.jpg" alt="Quesadilla"></div>
+    <div class="gallery-item"><img src="images/food4.jpg" alt="Pollo en chile rojo"></div>
+    <div class="gallery-item"><img src="images/storefront.jpg" alt="Restaurant storefront"></div>
+    <div class="gallery-item"><img src="images/interior2.jpg" alt="Dining area"></div>
+  </div>
+</section>
+
+<section class="section reviews">
+  <div class="section-header">
+    <span class="section-eyebrow">Lo que dicen</span>
+    <h2>Real food. <em>Real love.</em></h2>
+  </div>
+
+  <div class="reviews-rating">
+    <div class="stars">★★★★★</div>
+    <div class="rating-text"><strong>4.6</strong> from happy customers</div>
+  </div>
+
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p>The enchiladas Michoacanas are the real deal. Tastes exactly like my abuela used to make. Portions are huge and the staff is super friendly.</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">M</div>
+        <div class="reviewer-info">
+          <div class="name">María G.</div>
+          <div class="meta">Local guide</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p>Found this hidden gem on Alondra and I'm hooked. The chilaquiles are perfect and the horchata is so fresh. Already came back twice this week.</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">J</div>
+        <div class="reviewer-info">
+          <div class="name">Jose R.</div>
+          <div class="meta">Bellflower, CA</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p>Authentic Mexican breakfast at its best. Came with my family on a Saturday and we all left full and happy. The quesadillas? Order them. Trust me.</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">A</div>
+        <div class="reviewer-info">
+          <div class="name">Andrea L.</div>
+          <div class="meta">Long Beach, CA</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section location" id="location">
+  <div class="section-header">
+    <span class="section-eyebrow">Visítanos</span>
+    <h2>Come <em>say hola.</em></h2>
+  </div>
+
+  <div class="location-grid">
+    <div class="location-info">
+      <div class="location-detail">
+        <div class="icon">📍</div>
+        <div>
+          <div class="label">Address</div>
+          <a href="https://maps.google.com/?q=9260+Alondra+Blvd+Bellflower+CA+90706" target="_blank" class="value">9260 Alondra Blvd<br>Bellflower, CA 90706</a>
+        </div>
+      </div>
+
+      <div class="location-detail">
+        <div class="icon">📞</div>
+        <div>
+          <div class="label">Phone</div>
+          <a href="tel:5627359542" class="value">(562) 735-9542</a>
+        </div>
+      </div>
+
+      <div class="location-detail">
+        <div class="icon">🕒</div>
+        <div style="flex:1;">
+          <div class="label">Hours</div>
+          <div class="hours-table" id="hoursTable">
+            <span class="day">Monday</span><span class="time closed">Closed</span>
+            <span class="day">Tuesday</span><span class="time">9:00 AM – 6:30 PM</span>
+            <span class="day">Wednesday</span><span class="time">9:00 AM – 6:30 PM</span>
+            <span class="day">Thursday</span><span class="time">9:00 AM – 6:30 PM</span>
+            <span class="day">Friday</span><span class="time">9:00 AM – 6:30 PM</span>
+            <span class="day">Saturday</span><span class="time">9:00 AM – 6:30 PM</span>
+            <span class="day">Sunday</span><span class="time">9:00 AM – 6:30 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="location-map">
+      <iframe src="https://www.google.com/maps?q=9260+Alondra+Blvd+Bellflower+CA+90706&output=embed" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="images/logo.jpeg" alt="La Ruana logo" class="footer-logo">
+  <h3>Enchiladas Michoacanas La Ruana</h3>
+  <p class="tagline">Auténtico sabor mexicano</p>
+
+  <div class="social-links">
+    <a href="https://www.instagram.com/enchiladaslaruana/" target="_blank" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01"/></svg>
+    </a>
+    <a href="https://www.facebook.com/Enchiladas-Michoacanas-Michoacanas" target="_blank" aria-label="Facebook">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+    </a>
+    <a href="tel:5627359542" aria-label="Call">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+    </a>
+  </div>
+
+  <div class="footer-divider"></div>
+
+  <p class="copyright">9260 Alondra Blvd, Bellflower, CA 90706 • © 2026 La Ruana</p>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:5627359542">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+    Call
+  </a>
+  <a href="https://maps.google.com/?q=9260+Alondra+Blvd+Bellflower+CA+90706" target="_blank">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    Map
+  </a>
+  <a href="#menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    Menu
+  </a>
+  <a href="#order" class="primary">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+    Order
+  </a>
+</div>
+
+<script>
+const today = new Date().getDay();
+const dayMap = [6, 0, 1, 2, 3, 4, 5];
+const hoursRows = document.querySelectorAll('#hoursTable .day');
+if (hoursRows[dayMap[today]]) {
+  const dayElement = hoursRows[dayMap[today]];
+  dayElement.classList.add('today');
+  dayElement.nextElementSibling.classList.add('today');
+}
+
+function updateStatus() {
+  const now = new Date();
+  const day = now.getDay();
+  const hours = now.getHours();
+  const mins = now.getMinutes();
+  const totalMins = hours * 60 + mins;
+  const openTime = 9 * 60;
+  const closeTime = 18 * 60 + 30;
+
+  const status = document.getElementById('openStatus');
+  const bar = document.getElementById('topBar');
+
+  if (day === 1) {
+    status.textContent = 'Closed Today • Open Tuesday 9:00 AM';
+    bar.classList.add('closed');
+  } else if (totalMins >= openTime && totalMins < closeTime) {
+    status.textContent = 'Open Now • Closes 6:30 PM';
+    bar.classList.remove('closed');
+  } else {
+    status.textContent = 'Closed Now • Open at 9:00 AM';
+    bar.classList.add('closed');
+  }
+}
+updateStatus();
+
+document.querySelectorAll('.menu-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>
